@@ -1,1 +1,4 @@
-
+- I1_model.py prior to the final-stage decoding fusion in MedNeXt-S, two 32-channel feature streams are processed using modality masking and regional probability calibration.
+- I2_losses.py implements counterfactual evidence transfer specifically for training. It utilizes a weighted Bernoulli KL divergence based on the positive part of the difference between the Brier errors of the student model and a frozen teacher model.
+- I3_sfbdc.py implements S-FBDC-v2. Risk-weighted corrections for remote and boundary branches are processed via a tanh function and projection, scaled, and then added back to the initial logits.
+- full_model.py defines the configuration for inference. It retains the module import structure from the original experimental project; running it requires the original project directory, the MedNeXt dependencies, and the model weights.
