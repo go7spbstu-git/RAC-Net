@@ -1,5 +1,6 @@
 You can download the raw images and label files from the following link.
 Link: https://pan.baidu.com/s/1ZPXMBQjYkFb2cacCENcxMQ?pwd=s23e Extraction code: s23e 
+Or huggingface Link: https://huggingface.co/datasets/SAIXAI/RAC-Net
 
 - data/cases/ contains 7 cases, each with four-modal MRI data and ground truth. The labels t1n, t1c, t2w, and t2f correspond to T1, T1ce, T2, and FLAIR, respectively.
 - data/labelmaps/ is organized by model, case, and input configuration. "i3_combo" corresponds to "Ours." Labels 0, 1, 2, and 3 correspond to background, NET, SNFH, and ET, respectively. WT = {1, 2, 3}, TC = {1, 3}, and ET = {3}.
